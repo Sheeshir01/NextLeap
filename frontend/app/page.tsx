@@ -88,7 +88,7 @@ export default function LandingPage() {
           ))}
         </div>
 
-        {/* Interactive Light Effect */
+        {/* Interactive Light Effect */}
         <div
           className="absolute w-96 h-96 bg-gradient-radial from-red-500/20 to-transparent rounded-full blur-3xl transition-all duration-1000 ease-out"
           style={{
